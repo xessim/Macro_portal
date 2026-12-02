@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T03:19:24.358617Z",
+  "updated": "2026-12-02T04:01:12.014624Z",
   "source": "Federal Reserve Economic Data (FRED)",
   "indicators": {
     "FEDFUNDS": {
@@ -7,13 +7,9 @@
       "label": "Fed Funds Rate",
       "value": 3.88,
       "unit": "%",
-      "change": 0.13,
-      "date": "2026-10-01",
+      "change": 0.0,
+      "date": "2026-11-01",
       "history": [
-        {
-          "date": "2026-06-01",
-          "value": 3.63
-        },
         {
           "date": "2026-07-01",
           "value": 3.63
@@ -29,21 +25,21 @@
         {
           "date": "2026-10-01",
           "value": 3.88
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.88
         }
       ]
     },
     "DGS2": {
       "id": "DGS2",
       "label": "2Y Treasury Yield",
-      "value": 4.69,
+      "value": 4.74,
       "unit": "%",
-      "change": 0.08,
-      "date": "2026-11-27",
+      "change": 0.05,
+      "date": "2026-11-30",
       "history": [
-        {
-          "date": "2026-11-23",
-          "value": 4.63
-        },
         {
           "date": "2026-11-24",
           "value": 4.63
@@ -55,21 +51,21 @@
         {
           "date": "2026-11-27",
           "value": 4.69
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.74
         }
       ]
     },
     "DGS10": {
       "id": "DGS10",
       "label": "10Y Treasury Yield",
-      "value": 4.94,
+      "value": 4.93,
       "unit": "%",
-      "change": 0.09,
-      "date": "2026-11-27",
+      "change": -0.01,
+      "date": "2026-11-30",
       "history": [
-        {
-          "date": "2026-11-23",
-          "value": 4.92
-        },
         {
           "date": "2026-11-24",
           "value": 4.91
@@ -81,21 +77,21 @@
         {
           "date": "2026-11-27",
           "value": 4.94
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.93
         }
       ]
     },
     "DGS30": {
       "id": "DGS30",
       "label": "30Y Treasury Yield",
-      "value": 5.33,
+      "value": 5.31,
       "unit": "%",
-      "change": 0.09,
-      "date": "2026-11-27",
+      "change": -0.02,
+      "date": "2026-11-30",
       "history": [
-        {
-          "date": "2026-11-23",
-          "value": 5.29
-        },
         {
           "date": "2026-11-24",
           "value": 5.3
@@ -107,6 +103,10 @@
         {
           "date": "2026-11-27",
           "value": 5.33
+        },
+        {
+          "date": "2026-11-30",
+          "value": 5.31
         }
       ]
     },
