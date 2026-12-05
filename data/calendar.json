@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-04T21:15:41.293102Z",
+  "updated": "2026-12-05T02:57:22.267195Z",
   "source": "Finnhub Economic Calendar API",
-  "from": "2026-12-04",
-  "to": "2026-12-18",
+  "from": "2026-12-05",
+  "to": "2026-12-19",
   "events": [
     {
       "id": "placeholder-1",
-      "time": "2026-12-04T13:30:00",
+      "time": "2026-12-05T13:30:00",
       "name": "Add your FINNHUB_KEY to GitHub Secrets",
       "source": "MacroDesk Setup",
       "impact": "high",
