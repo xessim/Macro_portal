@@ -1,42 +1,34 @@
 {
-  "updated": "2026-12-11T06:14:59.843846Z",
+  "updated": "2026-12-12T00:11:59.913798Z",
   "source": "CFTC Commitment of Traders \u2014 Legacy Futures Only",
   "note": "Non-commercial (speculative) net positions. Percentile of 3-year range.",
-  "report_date": "2026-12-01",
+  "report_date": "2026-12-08",
   "instruments": [
     {
       "asset": "EUR/USD",
-      "cftc_name": "EURO FX/BRITISH POUND XRATE - CHICAGO MERCANTILE EXCHANGE",
+      "cftc_name": "EURO FX/JAPANESE YEN XRATE - CHICAGO MERCANTILE EXCHANGE",
       "category": "FX",
       "tags": [
         "EUR",
         "FX"
       ],
-      "date": "2026-12-01",
-      "net": -82,
-      "longs": 3816,
-      "shorts": 3898,
-      "oi": 21975,
-      "week_chg": -1040,
-      "pctile": 47,
+      "date": "2026-12-08",
+      "net": -82516,
+      "longs": 216989,
+      "shorts": 299505,
+      "oi": 911914,
+      "week_chg": 12578,
+      "pctile": 22,
       "direction": "short",
-      "crowd": "neutral",
-      "signal": null,
+      "crowd": "short",
+      "signal": {
+        "type": "LONG",
+        "strength": "mild",
+        "color": "green"
+      },
       "net_min": -157791,
       "net_max": 180305,
       "history": [
-        {
-          "date": "2026-10-06",
-          "net": 1180
-        },
-        {
-          "date": "2026-10-06",
-          "net": -99332
-        },
-        {
-          "date": "2026-10-13",
-          "net": -137573
-        },
         {
           "date": "2026-10-13",
           "net": 1635
@@ -119,7 +111,7 @@
         },
         {
           "date": "2026-12-01",
-          "net": -2180
+          "net": -82
         },
         {
           "date": "2026-12-01",
@@ -127,7 +119,19 @@
         },
         {
           "date": "2026-12-01",
-          "net": -82
+          "net": -2180
+        },
+        {
+          "date": "2026-12-08",
+          "net": -458
+        },
+        {
+          "date": "2026-12-08",
+          "net": -1749
+        },
+        {
+          "date": "2026-12-08",
+          "net": -82516
         }
       ]
     },
@@ -139,27 +143,19 @@
         "GBP",
         "FX"
       ],
-      "date": "2026-12-01",
-      "net": -36015,
-      "longs": 65930,
-      "shorts": 101945,
-      "oi": 281929,
-      "week_chg": 598,
-      "pctile": 45,
+      "date": "2026-12-08",
+      "net": -10735,
+      "longs": 88842,
+      "shorts": 99577,
+      "oi": 321465,
+      "week_chg": 25280,
+      "pctile": 64,
       "direction": "short",
-      "crowd": "neutral",
+      "crowd": "long",
       "signal": null,
       "net_min": -106964,
-      "net_max": 51634,
+      "net_max": 42857,
       "history": [
-        {
-          "date": "2026-09-08",
-          "net": -58836
-        },
-        {
-          "date": "2026-09-08",
-          "net": -23
-        },
         {
           "date": "2026-09-15",
           "net": -58715
@@ -250,11 +246,19 @@
         },
         {
           "date": "2026-12-01",
-          "net": -2180
+          "net": -36015
         },
         {
           "date": "2026-12-01",
-          "net": -36015
+          "net": -2180
+        },
+        {
+          "date": "2026-12-08",
+          "net": -1749
+        },
+        {
+          "date": "2026-12-08",
+          "net": -10735
         }
       ]
     },
@@ -266,31 +270,19 @@
         "JPY",
         "FX"
       ],
-      "date": "2026-12-01",
-      "net": 90615,
-      "longs": 230603,
-      "shorts": 139988,
-      "oi": 458509,
-      "week_chg": -49103,
-      "pctile": 74,
+      "date": "2026-12-08",
+      "net": 40557,
+      "longs": 170962,
+      "shorts": 130405,
+      "oi": 459519,
+      "week_chg": -50058,
+      "pctile": 60,
       "direction": "long",
       "crowd": "long",
-      "signal": {
-        "type": "SHORT",
-        "strength": "mild",
-        "color": "amber"
-      },
+      "signal": null,
       "net_min": -163412,
       "net_max": 179212,
       "history": [
-        {
-          "date": "2026-09-01",
-          "net": 1918
-        },
-        {
-          "date": "2026-09-08",
-          "net": 10796
-        },
         {
           "date": "2026-09-08",
           "net": 2155
@@ -381,11 +373,19 @@
         },
         {
           "date": "2026-12-01",
-          "net": -82
+          "net": 90615
         },
         {
           "date": "2026-12-01",
-          "net": 90615
+          "net": -82
+        },
+        {
+          "date": "2026-12-08",
+          "net": -458
+        },
+        {
+          "date": "2026-12-08",
+          "net": 40557
         }
       ]
     },
@@ -397,27 +397,19 @@
         "AUD",
         "FX"
       ],
-      "date": "2026-12-01",
-      "net": -167381,
-      "longs": 61477,
-      "shorts": 228858,
-      "oi": 492351,
-      "week_chg": 17447,
-      "pctile": 6,
+      "date": "2026-12-08",
+      "net": -95822,
+      "longs": 54173,
+      "shorts": 149995,
+      "oi": 515829,
+      "week_chg": 71559,
+      "pctile": 33,
       "direction": "short",
-      "crowd": "extreme-short",
-      "signal": {
-        "type": "LONG",
-        "strength": "strong",
-        "color": "green"
-      },
+      "crowd": "short",
+      "signal": null,
       "net_min": -184828,
       "net_max": 85644,
       "history": [
-        {
-          "date": "2026-06-09",
-          "net": 18160
-        },
         {
           "date": "2026-06-16",
           "net": -4125
@@ -517,6 +509,10 @@
         {
           "date": "2026-12-01",
           "net": -167381
+        },
+        {
+          "date": "2026-12-08",
+          "net": -95822
         }
       ]
     },
@@ -528,23 +524,19 @@
         "CAD",
         "FX"
       ],
-      "date": "2026-12-01",
-      "net": -65095,
-      "longs": 70597,
-      "shorts": 135692,
-      "oi": 353774,
-      "week_chg": -30124,
-      "pctile": 56,
+      "date": "2026-12-08",
+      "net": -105031,
+      "longs": 30914,
+      "shorts": 135945,
+      "oi": 360559,
+      "week_chg": -39936,
+      "pctile": 39,
       "direction": "short",
-      "crowd": "neutral",
+      "crowd": "short",
       "signal": null,
       "net_min": -196263,
       "net_max": 36159,
       "history": [
-        {
-          "date": "2026-06-09",
-          "net": -119999
-        },
         {
           "date": "2026-06-16",
           "net": -132901
@@ -644,6 +636,10 @@
         {
           "date": "2026-12-01",
           "net": -65095
+        },
+        {
+          "date": "2026-12-08",
+          "net": -105031
         }
       ]
     },
@@ -655,27 +651,19 @@
         "CHF",
         "FX"
       ],
-      "date": "2026-12-01",
-      "net": -8252,
-      "longs": 25171,
-      "shorts": 33423,
-      "oi": 138982,
-      "week_chg": -4217,
-      "pctile": 90,
+      "date": "2026-12-08",
+      "net": -20487,
+      "longs": 7764,
+      "shorts": 28251,
+      "oi": 141451,
+      "week_chg": -12235,
+      "pctile": 63,
       "direction": "short",
-      "crowd": "extreme-long",
-      "signal": {
-        "type": "SHORT",
-        "strength": "strong",
-        "color": "red"
-      },
+      "crowd": "long",
+      "signal": null,
       "net_min": -49793,
       "net_max": -3445,
       "history": [
-        {
-          "date": "2026-06-09",
-          "net": -36665
-        },
         {
           "date": "2026-06-16",
           "net": -40058
@@ -775,6 +763,10 @@
         {
           "date": "2026-12-01",
           "net": -8252
+        },
+        {
+          "date": "2026-12-08",
+          "net": -20487
         }
       ]
     },
@@ -1172,73 +1164,25 @@
     },
     {
       "asset": "S&P 500",
-      "cftc_name": "E-MINI S&P TECHNOLOGY INDEX - CHICAGO MERCANTILE EXCHANGE",
+      "cftc_name": "E-MINI S&P 400 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE",
       "category": "Equity",
       "tags": [
         "EQUITY",
         "USD"
       ],
-      "date": "2026-12-01",
-      "net": 2141,
-      "longs": 2141,
-      "shorts": 0,
-      "oi": 62154,
-      "week_chg": -1072,
-      "pctile": 49,
-      "direction": "long",
+      "date": "2026-12-08",
+      "net": -2676,
+      "longs": 1311,
+      "shorts": 3987,
+      "oi": 28266,
+      "week_chg": 46,
+      "pctile": 45,
+      "direction": "short",
       "crowd": "neutral",
       "signal": null,
-      "net_min": -178977,
-      "net_max": 192100,
+      "net_min": -162712,
+      "net_max": 192692,
       "history": [
-        {
-          "date": "2026-11-17",
-          "net": 4921
-        },
-        {
-          "date": "2026-11-17",
-          "net": 1476
-        },
-        {
-          "date": "2026-11-17",
-          "net": 3530
-        },
-        {
-          "date": "2026-11-24",
-          "net": -52246
-        },
-        {
-          "date": "2026-11-24",
-          "net": 192100
-        },
-        {
-          "date": "2026-11-24",
-          "net": -3158
-        },
-        {
-          "date": "2026-11-24",
-          "net": 448
-        },
-        {
-          "date": "2026-11-24",
-          "net": 3112
-        },
-        {
-          "date": "2026-11-24",
-          "net": 3213
-        },
-        {
-          "date": "2026-11-24",
-          "net": 2849
-        },
-        {
-          "date": "2026-11-24",
-          "net": 1098
-        },
-        {
-          "date": "2026-11-24",
-          "net": 1179
-        },
         {
           "date": "2026-11-24",
           "net": 1451
@@ -1249,43 +1193,7 @@
         },
         {
           "date": "2026-12-01",
-          "net": 309
-        },
-        {
-          "date": "2026-12-01",
-          "net": 924
-        },
-        {
-          "date": "2026-12-01",
-          "net": 3453
-        },
-        {
-          "date": "2026-12-01",
-          "net": 663
-        },
-        {
-          "date": "2026-12-01",
-          "net": 1450
-        },
-        {
-          "date": "2026-12-01",
-          "net": -64
-        },
-        {
-          "date": "2026-12-01",
-          "net": 182479
-        },
-        {
-          "date": "2026-12-01",
-          "net": 2897
-        },
-        {
-          "date": "2026-12-01",
-          "net": 4071
-        },
-        {
-          "date": "2026-12-01",
-          "net": -41410
+          "net": 2141
         },
         {
           "date": "2026-12-01",
@@ -1293,7 +1201,91 @@
         },
         {
           "date": "2026-12-01",
-          "net": 2141
+          "net": -41410
+        },
+        {
+          "date": "2026-12-01",
+          "net": 4071
+        },
+        {
+          "date": "2026-12-01",
+          "net": 2897
+        },
+        {
+          "date": "2026-12-01",
+          "net": 182479
+        },
+        {
+          "date": "2026-12-01",
+          "net": -64
+        },
+        {
+          "date": "2026-12-01",
+          "net": 1450
+        },
+        {
+          "date": "2026-12-01",
+          "net": 663
+        },
+        {
+          "date": "2026-12-01",
+          "net": 3453
+        },
+        {
+          "date": "2026-12-01",
+          "net": 924
+        },
+        {
+          "date": "2026-12-01",
+          "net": 309
+        },
+        {
+          "date": "2026-12-08",
+          "net": 4065
+        },
+        {
+          "date": "2026-12-08",
+          "net": 2248
+        },
+        {
+          "date": "2026-12-08",
+          "net": -804
+        },
+        {
+          "date": "2026-12-08",
+          "net": 1268
+        },
+        {
+          "date": "2026-12-08",
+          "net": 5230
+        },
+        {
+          "date": "2026-12-08",
+          "net": 878
+        },
+        {
+          "date": "2026-12-08",
+          "net": 1850
+        },
+        {
+          "date": "2026-12-08",
+          "net": 192692
+        },
+        {
+          "date": "2026-12-08",
+          "net": -68495
+        },
+        {
+          "date": "2026-12-08",
+          "net": 1085
+        },
+        {
+          "date": "2026-12-08",
+          "net": 1299
+        },
+        {
+          "date": "2026-12-08",
+          "net": -2676
         }
       ]
     },
@@ -1305,23 +1297,23 @@
         "EQUITY",
         "USD"
       ],
-      "date": "2026-12-01",
-      "net": 22961,
-      "longs": 77538,
-      "shorts": 54577,
-      "oi": 332018,
-      "week_chg": -1476,
-      "pctile": 68,
+      "date": "2026-12-08",
+      "net": 30981,
+      "longs": 69614,
+      "shorts": 38633,
+      "oi": 310263,
+      "week_chg": 8022,
+      "pctile": 76,
       "direction": "long",
       "crowd": "long",
-      "signal": null,
+      "signal": {
+        "type": "SHORT",
+        "strength": "mild",
+        "color": "amber"
+      },
       "net_min": -42905,
       "net_max": 54111,
       "history": [
-        {
-          "date": "2026-06-09",
-          "net": -10981
-        },
         {
           "date": "2026-06-16",
           "net": -20866
@@ -1421,6 +1413,10 @@
         {
           "date": "2026-12-01",
           "net": 22961
+        },
+        {
+          "date": "2026-12-08",
+          "net": 30981
         }
       ]
     },
@@ -1432,23 +1428,19 @@
         "EQUITY",
         "USD"
       ],
-      "date": "2026-12-01",
-      "net": 1226,
-      "longs": 3899,
-      "shorts": 2673,
-      "oi": 59364,
-      "week_chg": -278,
-      "pctile": 50,
-      "direction": "long",
+      "date": "2026-12-08",
+      "net": -897,
+      "longs": 2378,
+      "shorts": 3275,
+      "oi": 61081,
+      "week_chg": -2123,
+      "pctile": 41,
+      "direction": "short",
       "crowd": "neutral",
       "signal": null,
       "net_min": -9729,
       "net_max": 12049,
       "history": [
-        {
-          "date": "2026-06-09",
-          "net": 9196
-        },
         {
           "date": "2026-06-16",
           "net": 7250
@@ -1548,6 +1540,10 @@
         {
           "date": "2026-12-01",
           "net": 1226
+        },
+        {
+          "date": "2026-12-08",
+          "net": -897
         }
       ]
     },
@@ -1558,13 +1554,13 @@
       "tags": [
         "EQUITY"
       ],
-      "date": "2026-12-01",
-      "net": -27583,
-      "longs": 94078,
-      "shorts": 121661,
-      "oi": 318554,
-      "week_chg": 6091,
-      "pctile": 71,
+      "date": "2026-12-08",
+      "net": -28156,
+      "longs": 80529,
+      "shorts": 108685,
+      "oi": 313638,
+      "week_chg": -573,
+      "pctile": 70,
       "direction": "short",
       "crowd": "long",
       "signal": {
@@ -1575,10 +1571,6 @@
       "net_min": -120434,
       "net_max": 10943,
       "history": [
-        {
-          "date": "2026-06-09",
-          "net": -74420
-        },
         {
           "date": "2026-06-16",
           "net": -66739
@@ -1678,41 +1670,37 @@
         {
           "date": "2026-12-01",
           "net": -27583
+        },
+        {
+          "date": "2026-12-08",
+          "net": -28156
         }
       ]
     },
     {
       "asset": "Gold",
-      "cftc_name": "PAX GOLD PERP STYLE - COINBASE DERIVATIVES, LLC",
+      "cftc_name": "GOLD - COMMODITY EXCHANGE INC.",
       "category": "Commodities",
       "tags": [
         "COMMODITY"
       ],
-      "date": "2026-12-01",
-      "net": 151238,
-      "longs": 205002,
-      "shorts": 53764,
-      "oi": 349733,
-      "week_chg": -6111,
-      "pctile": 62,
-      "direction": "long",
-      "crowd": "long",
-      "signal": null,
+      "date": "2026-12-08",
+      "net": -403,
+      "longs": 905,
+      "shorts": 1308,
+      "oi": 1543,
+      "week_chg": 185,
+      "pctile": 13,
+      "direction": "short",
+      "crowd": "extreme-short",
+      "signal": {
+        "type": "LONG",
+        "strength": "strong",
+        "color": "green"
+      },
       "net_min": -40665,
       "net_max": 266749,
       "history": [
-        {
-          "date": "2026-10-06",
-          "net": -27012
-        },
-        {
-          "date": "2026-10-06",
-          "net": 210335
-        },
-        {
-          "date": "2026-10-13",
-          "net": -500
-        },
         {
           "date": "2026-10-13",
           "net": -28058
@@ -1799,11 +1787,23 @@
         },
         {
           "date": "2026-12-01",
-          "net": -21720
+          "net": 151238
         },
         {
           "date": "2026-12-01",
-          "net": 151238
+          "net": -21720
+        },
+        {
+          "date": "2026-12-08",
+          "net": 160260
+        },
+        {
+          "date": "2026-12-08",
+          "net": -19825
+        },
+        {
+          "date": "2026-12-08",
+          "net": -403
         }
       ]
     },
@@ -1814,23 +1814,19 @@
       "tags": [
         "COMMODITY"
       ],
-      "date": "2026-12-01",
-      "net": 14527,
-      "longs": 35221,
-      "shorts": 20694,
-      "oi": 107794,
-      "week_chg": -1312,
-      "pctile": 36,
+      "date": "2026-12-08",
+      "net": 12627,
+      "longs": 34714,
+      "shorts": 22087,
+      "oi": 114547,
+      "week_chg": -1900,
+      "pctile": 34,
       "direction": "long",
       "crowd": "short",
       "signal": null,
       "net_min": -15347,
       "net_max": 67174,
       "history": [
-        {
-          "date": "2026-07-21",
-          "net": 23465
-        },
         {
           "date": "2026-07-28",
           "net": 22217
@@ -1930,6 +1926,10 @@
         {
           "date": "2026-12-01",
           "net": 14527
+        },
+        {
+          "date": "2026-12-08",
+          "net": 12627
         }
       ]
     },
@@ -1940,27 +1940,23 @@
       "tags": [
         "COMMODITY"
       ],
-      "date": "2026-12-01",
-      "net": -12838,
-      "longs": 65560,
-      "shorts": 78398,
-      "oi": 724047,
-      "week_chg": 5517,
-      "pctile": 24,
+      "date": "2026-12-08",
+      "net": -24903,
+      "longs": 59262,
+      "shorts": 84165,
+      "oi": 720091,
+      "week_chg": -12065,
+      "pctile": 15,
       "direction": "short",
-      "crowd": "short",
+      "crowd": "extreme-short",
       "signal": {
         "type": "LONG",
-        "strength": "mild",
+        "strength": "strong",
         "color": "green"
       },
       "net_min": -45002,
       "net_max": 90768,
       "history": [
-        {
-          "date": "2026-06-09",
-          "net": 3379
-        },
         {
           "date": "2026-06-16",
           "net": 21931
@@ -2060,6 +2056,10 @@
         {
           "date": "2026-12-01",
           "net": -12838
+        },
+        {
+          "date": "2026-12-08",
+          "net": -24903
         }
       ]
     },
@@ -2200,23 +2200,19 @@
       "tags": [
         "COMMODITY"
       ],
-      "date": "2026-12-01",
-      "net": 8199,
-      "longs": 63659,
-      "shorts": 55460,
-      "oi": 287487,
-      "week_chg": -1408,
-      "pctile": 33,
+      "date": "2026-12-08",
+      "net": 11751,
+      "longs": 65186,
+      "shorts": 53435,
+      "oi": 288583,
+      "week_chg": 3552,
+      "pctile": 36,
       "direction": "long",
       "crowd": "short",
       "signal": null,
       "net_min": -32697,
       "net_max": 92476,
       "history": [
-        {
-          "date": "2026-06-09",
-          "net": 74450
-        },
         {
           "date": "2026-06-16",
           "net": 75350
@@ -2316,273 +2312,15 @@
         {
           "date": "2026-12-01",
           "net": 8199
+        },
+        {
+          "date": "2026-12-08",
+          "net": 11751
         }
       ]
     }
   ],
   "extremes": [
-    {
-      "asset": "AUD/USD",
-      "cftc_name": "AUSTRALIAN DOLLAR - CHICAGO MERCANTILE EXCHANGE",
-      "category": "FX",
-      "tags": [
-        "AUD",
-        "FX"
-      ],
-      "date": "2026-12-01",
-      "net": -167381,
-      "longs": 61477,
-      "shorts": 228858,
-      "oi": 492351,
-      "week_chg": 17447,
-      "pctile": 6,
-      "direction": "short",
-      "crowd": "extreme-short",
-      "signal": {
-        "type": "LONG",
-        "strength": "strong",
-        "color": "green"
-      },
-      "net_min": -184828,
-      "net_max": 85644,
-      "history": [
-        {
-          "date": "2026-06-09",
-          "net": 18160
-        },
-        {
-          "date": "2026-06-16",
-          "net": -4125
-        },
-        {
-          "date": "2026-06-23",
-          "net": -13012
-        },
-        {
-          "date": "2026-06-30",
-          "net": -17700
-        },
-        {
-          "date": "2026-07-07",
-          "net": -24651
-        },
-        {
-          "date": "2026-07-14",
-          "net": -30710
-        },
-        {
-          "date": "2026-07-21",
-          "net": -37685
-        },
-        {
-          "date": "2026-07-28",
-          "net": -39964
-        },
-        {
-          "date": "2026-08-04",
-          "net": -33190
-        },
-        {
-          "date": "2026-08-11",
-          "net": -39223
-        },
-        {
-          "date": "2026-08-18",
-          "net": -44159
-        },
-        {
-          "date": "2026-08-25",
-          "net": -44455
-        },
-        {
-          "date": "2026-09-01",
-          "net": -39406
-        },
-        {
-          "date": "2026-09-08",
-          "net": -34870
-        },
-        {
-          "date": "2026-09-15",
-          "net": -38906
-        },
-        {
-          "date": "2026-09-22",
-          "net": -46814
-        },
-        {
-          "date": "2026-09-29",
-          "net": -63239
-        },
-        {
-          "date": "2026-10-06",
-          "net": -98588
-        },
-        {
-          "date": "2026-10-13",
-          "net": -117299
-        },
-        {
-          "date": "2026-10-20",
-          "net": -127292
-        },
-        {
-          "date": "2026-10-27",
-          "net": -128315
-        },
-        {
-          "date": "2026-11-03",
-          "net": -129457
-        },
-        {
-          "date": "2026-11-10",
-          "net": -151753
-        },
-        {
-          "date": "2026-11-17",
-          "net": -182060
-        },
-        {
-          "date": "2026-11-24",
-          "net": -184828
-        },
-        {
-          "date": "2026-12-01",
-          "net": -167381
-        }
-      ]
-    },
-    {
-      "asset": "USD/CHF",
-      "cftc_name": "SWISS FRANC - CHICAGO MERCANTILE EXCHANGE",
-      "category": "FX",
-      "tags": [
-        "CHF",
-        "FX"
-      ],
-      "date": "2026-12-01",
-      "net": -8252,
-      "longs": 25171,
-      "shorts": 33423,
-      "oi": 138982,
-      "week_chg": -4217,
-      "pctile": 90,
-      "direction": "short",
-      "crowd": "extreme-long",
-      "signal": {
-        "type": "SHORT",
-        "strength": "strong",
-        "color": "red"
-      },
-      "net_min": -49793,
-      "net_max": -3445,
-      "history": [
-        {
-          "date": "2026-06-09",
-          "net": -36665
-        },
-        {
-          "date": "2026-06-16",
-          "net": -40058
-        },
-        {
-          "date": "2026-06-23",
-          "net": -41094
-        },
-        {
-          "date": "2026-06-30",
-          "net": -38958
-        },
-        {
-          "date": "2026-07-07",
-          "net": -37414
-        },
-        {
-          "date": "2026-07-14",
-          "net": -36956
-        },
-        {
-          "date": "2026-07-21",
-          "net": -34242
-        },
-        {
-          "date": "2026-07-28",
-          "net": -33462
-        },
-        {
-          "date": "2026-08-04",
-          "net": -32822
-        },
-        {
-          "date": "2026-08-11",
-          "net": -32462
-        },
-        {
-          "date": "2026-08-18",
-          "net": -27278
-        },
-        {
-          "date": "2026-08-25",
-          "net": -19946
-        },
-        {
-          "date": "2026-09-01",
-          "net": -22876
-        },
-        {
-          "date": "2026-09-08",
-          "net": -29985
-        },
-        {
-          "date": "2026-09-15",
-          "net": -28988
-        },
-        {
-          "date": "2026-09-22",
-          "net": -26752
-        },
-        {
-          "date": "2026-09-29",
-          "net": -24617
-        },
-        {
-          "date": "2026-10-06",
-          "net": -23740
-        },
-        {
-          "date": "2026-10-13",
-          "net": -22078
-        },
-        {
-          "date": "2026-10-20",
-          "net": -18150
-        },
-        {
-          "date": "2026-10-27",
-          "net": -20049
-        },
-        {
-          "date": "2026-11-03",
-          "net": -16589
-        },
-        {
-          "date": "2026-11-10",
-          "net": -9153
-        },
-        {
-          "date": "2026-11-17",
-          "net": -8281
-        },
-        {
-          "date": "2026-11-24",
-          "net": -4035
-        },
-        {
-          "date": "2026-12-01",
-          "net": -8252
-        }
-      ]
-    },
     {
       "asset": "2Y T-Note",
       "cftc_name": "2-YEAR U.S. TREASURY NOTES - CHICAGO BOARD OF TRADE",
@@ -2711,6 +2449,266 @@
         {
           "date": "2022-02-01",
           "net": 47474
+        }
+      ]
+    },
+    {
+      "asset": "Gold",
+      "cftc_name": "GOLD - COMMODITY EXCHANGE INC.",
+      "category": "Commodities",
+      "tags": [
+        "COMMODITY"
+      ],
+      "date": "2026-12-08",
+      "net": -403,
+      "longs": 905,
+      "shorts": 1308,
+      "oi": 1543,
+      "week_chg": 185,
+      "pctile": 13,
+      "direction": "short",
+      "crowd": "extreme-short",
+      "signal": {
+        "type": "LONG",
+        "strength": "strong",
+        "color": "green"
+      },
+      "net_min": -40665,
+      "net_max": 266749,
+      "history": [
+        {
+          "date": "2026-10-13",
+          "net": -28058
+        },
+        {
+          "date": "2026-10-13",
+          "net": 207879
+        },
+        {
+          "date": "2026-10-20",
+          "net": 266
+        },
+        {
+          "date": "2026-10-20",
+          "net": 199865
+        },
+        {
+          "date": "2026-10-20",
+          "net": -25679
+        },
+        {
+          "date": "2026-10-27",
+          "net": 594
+        },
+        {
+          "date": "2026-10-27",
+          "net": 186451
+        },
+        {
+          "date": "2026-10-27",
+          "net": -23368
+        },
+        {
+          "date": "2026-11-03",
+          "net": 418
+        },
+        {
+          "date": "2026-11-03",
+          "net": 179548
+        },
+        {
+          "date": "2026-11-03",
+          "net": -21165
+        },
+        {
+          "date": "2026-11-10",
+          "net": -312
+        },
+        {
+          "date": "2026-11-10",
+          "net": 190107
+        },
+        {
+          "date": "2026-11-10",
+          "net": -20151
+        },
+        {
+          "date": "2026-11-17",
+          "net": -296
+        },
+        {
+          "date": "2026-11-17",
+          "net": 166132
+        },
+        {
+          "date": "2026-11-17",
+          "net": -18517
+        },
+        {
+          "date": "2026-11-24",
+          "net": -476
+        },
+        {
+          "date": "2026-11-24",
+          "net": 157349
+        },
+        {
+          "date": "2026-11-24",
+          "net": -4303
+        },
+        {
+          "date": "2026-12-01",
+          "net": -588
+        },
+        {
+          "date": "2026-12-01",
+          "net": 151238
+        },
+        {
+          "date": "2026-12-01",
+          "net": -21720
+        },
+        {
+          "date": "2026-12-08",
+          "net": 160260
+        },
+        {
+          "date": "2026-12-08",
+          "net": -19825
+        },
+        {
+          "date": "2026-12-08",
+          "net": -403
+        }
+      ]
+    },
+    {
+      "asset": "Crude Oil (WTI)",
+      "cftc_name": "CRUDE OIL, LIGHT SWEET-WTI - ICE FUTURES EUROPE",
+      "category": "Commodities",
+      "tags": [
+        "COMMODITY"
+      ],
+      "date": "2026-12-08",
+      "net": -24903,
+      "longs": 59262,
+      "shorts": 84165,
+      "oi": 720091,
+      "week_chg": -12065,
+      "pctile": 15,
+      "direction": "short",
+      "crowd": "extreme-short",
+      "signal": {
+        "type": "LONG",
+        "strength": "strong",
+        "color": "green"
+      },
+      "net_min": -45002,
+      "net_max": 90768,
+      "history": [
+        {
+          "date": "2026-06-16",
+          "net": 21931
+        },
+        {
+          "date": "2026-06-23",
+          "net": 17424
+        },
+        {
+          "date": "2026-06-30",
+          "net": 6805
+        },
+        {
+          "date": "2026-07-07",
+          "net": 9203
+        },
+        {
+          "date": "2026-07-14",
+          "net": 16854
+        },
+        {
+          "date": "2026-07-21",
+          "net": 12514
+        },
+        {
+          "date": "2026-07-28",
+          "net": 3973
+        },
+        {
+          "date": "2026-08-04",
+          "net": 2484
+        },
+        {
+          "date": "2026-08-11",
+          "net": -6333
+        },
+        {
+          "date": "2026-08-18",
+          "net": -17451
+        },
+        {
+          "date": "2026-08-25",
+          "net": -15142
+        },
+        {
+          "date": "2026-09-01",
+          "net": -24651
+        },
+        {
+          "date": "2026-09-08",
+          "net": -24784
+        },
+        {
+          "date": "2026-09-15",
+          "net": -17845
+        },
+        {
+          "date": "2026-09-22",
+          "net": -6548
+        },
+        {
+          "date": "2026-09-29",
+          "net": -5740
+        },
+        {
+          "date": "2026-10-06",
+          "net": -12446
+        },
+        {
+          "date": "2026-10-13",
+          "net": -22903
+        },
+        {
+          "date": "2026-10-20",
+          "net": -23995
+        },
+        {
+          "date": "2026-10-27",
+          "net": -27195
+        },
+        {
+          "date": "2026-11-03",
+          "net": -25151
+        },
+        {
+          "date": "2026-11-10",
+          "net": -21861
+        },
+        {
+          "date": "2026-11-17",
+          "net": -19569
+        },
+        {
+          "date": "2026-11-24",
+          "net": -18355
+        },
+        {
+          "date": "2026-12-01",
+          "net": -12838
+        },
+        {
+          "date": "2026-12-08",
+          "net": -24903
         }
       ]
     },
@@ -2850,10 +2848,10 @@
   ],
   "summary": {
     "total": 18,
-    "extreme_long": 2,
-    "crowded_long": 5,
-    "neutral": 5,
-    "crowded_short": 4,
-    "extreme_short": 2
+    "extreme_long": 1,
+    "crowded_long": 6,
+    "neutral": 2,
+    "crowded_short": 6,
+    "extreme_short": 3
   }
 }
