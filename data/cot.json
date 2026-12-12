@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T00:11:59.913798Z",
+  "updated": "2026-12-12T06:12:58.595079Z",
   "source": "CFTC Commitment of Traders \u2014 Legacy Futures Only",
   "note": "Non-commercial (speculative) net positions. Percentile of 3-year range.",
   "report_date": "2026-12-08",
@@ -1679,18 +1679,18 @@
     },
     {
       "asset": "Gold",
-      "cftc_name": "GOLD - COMMODITY EXCHANGE INC.",
+      "cftc_name": "PAX GOLD PERP STYLE - COINBASE DERIVATIVES, LLC",
       "category": "Commodities",
       "tags": [
         "COMMODITY"
       ],
       "date": "2026-12-08",
-      "net": -403,
-      "longs": 905,
-      "shorts": 1308,
-      "oi": 1543,
-      "week_chg": 185,
-      "pctile": 13,
+      "net": -19825,
+      "longs": 20843,
+      "shorts": 40668,
+      "oi": 63295,
+      "week_chg": 1895,
+      "pctile": 7,
       "direction": "short",
       "crowd": "extreme-short",
       "signal": {
@@ -1795,15 +1795,15 @@
         },
         {
           "date": "2026-12-08",
+          "net": -403
+        },
+        {
+          "date": "2026-12-08",
           "net": 160260
         },
         {
           "date": "2026-12-08",
           "net": -19825
-        },
-        {
-          "date": "2026-12-08",
-          "net": -403
         }
       ]
     },
@@ -2454,18 +2454,18 @@
     },
     {
       "asset": "Gold",
-      "cftc_name": "GOLD - COMMODITY EXCHANGE INC.",
+      "cftc_name": "PAX GOLD PERP STYLE - COINBASE DERIVATIVES, LLC",
       "category": "Commodities",
       "tags": [
         "COMMODITY"
       ],
       "date": "2026-12-08",
-      "net": -403,
-      "longs": 905,
-      "shorts": 1308,
-      "oi": 1543,
-      "week_chg": 185,
-      "pctile": 13,
+      "net": -19825,
+      "longs": 20843,
+      "shorts": 40668,
+      "oi": 63295,
+      "week_chg": 1895,
+      "pctile": 7,
       "direction": "short",
       "crowd": "extreme-short",
       "signal": {
@@ -2570,15 +2570,15 @@
         },
         {
           "date": "2026-12-08",
+          "net": -403
+        },
+        {
+          "date": "2026-12-08",
           "net": 160260
         },
         {
           "date": "2026-12-08",
           "net": -19825
-        },
-        {
-          "date": "2026-12-08",
-          "net": -403
         }
       ]
     },
