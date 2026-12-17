@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:26:38.174137Z",
+  "updated": "2026-12-17T13:59:17.492421Z",
   "source": "Federal Reserve Economic Data (FRED)",
   "indicators": {
     "FEDFUNDS": {
@@ -125,15 +125,11 @@
     "T10Y2Y": {
       "id": "T10Y2Y",
       "label": "2s10s Spread",
-      "value": 17.0,
+      "value": 19.0,
       "unit": "bps",
       "change": null,
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "history": [
-        {
-          "date": "2026-12-09",
-          "value": 0.0
-        },
         {
           "date": "2026-12-10",
           "value": 0.0
@@ -149,21 +145,21 @@
         {
           "date": "2026-12-15",
           "value": 0.0
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.0
         }
       ]
     },
     "T10YIE": {
       "id": "T10YIE",
       "label": "10Y Breakeven Inflation",
-      "value": 2.07,
+      "value": 2.09,
       "unit": "%",
-      "change": -0.01,
-      "date": "2026-12-15",
+      "change": 0.02,
+      "date": "2026-12-16",
       "history": [
-        {
-          "date": "2026-12-09",
-          "value": 2.11
-        },
         {
           "date": "2026-12-10",
           "value": 2.13
@@ -179,6 +175,10 @@
         {
           "date": "2026-12-15",
           "value": 2.07
+        },
+        {
+          "date": "2026-12-16",
+          "value": 2.09
         }
       ]
     },
