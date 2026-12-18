@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-17T18:07:27.376320Z",
+  "updated": "2026-12-18T13:40:47.849090Z",
   "source": "CFTC Commitment of Traders \u2014 Legacy Futures Only",
   "note": "Non-commercial (speculative) net positions. Percentile of 3-year range.",
   "report_date": "2026-12-14",
   "instruments": [
     {
       "asset": "EUR/USD",
-      "cftc_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+      "cftc_name": "EURO FX/BRITISH POUND XRATE - CHICAGO MERCANTILE EXCHANGE",
       "category": "FX",
       "tags": [
         "EUR",
         "FX"
       ],
       "date": "2026-12-14",
-      "net": -2007,
-      "longs": 9903,
-      "shorts": 11910,
-      "oi": 53716,
-      "week_chg": -258,
+      "net": -979,
+      "longs": 2799,
+      "shorts": 3778,
+      "oi": 23782,
+      "week_chg": -521,
       "pctile": 46,
       "direction": "short",
       "crowd": "neutral",
@@ -119,40 +119,36 @@
         },
         {
           "date": "2026-12-14",
+          "net": -2007
+        },
+        {
+          "date": "2026-12-14",
           "net": -75755
         },
         {
           "date": "2026-12-14",
           "net": -979
-        },
-        {
-          "date": "2026-12-14",
-          "net": -2007
         }
       ]
     },
     {
       "asset": "GBP/USD",
-      "cftc_name": "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
+      "cftc_name": "EURO FX/BRITISH POUND XRATE - CHICAGO MERCANTILE EXCHANGE",
       "category": "FX",
       "tags": [
         "GBP",
         "FX"
       ],
       "date": "2026-12-14",
-      "net": -2007,
-      "longs": 9903,
-      "shorts": 11910,
-      "oi": 53716,
-      "week_chg": -258,
-      "pctile": 74,
+      "net": -13380,
+      "longs": 94708,
+      "shorts": 108088,
+      "oi": 349916,
+      "week_chg": -2645,
+      "pctile": 66,
       "direction": "short",
       "crowd": "long",
-      "signal": {
-        "type": "SHORT",
-        "strength": "mild",
-        "color": "amber"
-      },
+      "signal": null,
       "net_min": -106964,
       "net_max": 34395,
       "history": [
@@ -254,11 +250,11 @@
         },
         {
           "date": "2026-12-14",
-          "net": -13380
+          "net": -2007
         },
         {
           "date": "2026-12-14",
-          "net": -2007
+          "net": -13380
         }
       ]
     },
@@ -1775,15 +1771,15 @@
         },
         {
           "date": "2026-12-08",
+          "net": -403
+        },
+        {
+          "date": "2026-12-08",
           "net": 160260
         },
         {
           "date": "2026-12-08",
           "net": -19825
-        },
-        {
-          "date": "2026-12-08",
-          "net": -403
         },
         {
           "date": "2026-12-14",
