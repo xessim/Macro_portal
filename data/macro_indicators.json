@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T16:40:09.138044Z",
+  "updated": "2026-12-21T21:20:36.242918Z",
   "source": "Federal Reserve Economic Data (FRED)",
   "indicators": {
     "FEDFUNDS": {
@@ -37,13 +37,9 @@
       "label": "2Y Treasury Yield",
       "value": 4.81,
       "unit": "%",
-      "change": 0.1,
-      "date": "2026-12-17",
+      "change": 0.0,
+      "date": "2026-12-18",
       "history": [
-        {
-          "date": "2026-12-11",
-          "value": 4.74
-        },
         {
           "date": "2026-12-14",
           "value": 4.72
@@ -59,21 +55,21 @@
         {
           "date": "2026-12-17",
           "value": 4.81
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.81
         }
       ]
     },
     "DGS10": {
       "id": "DGS10",
       "label": "10Y Treasury Yield",
-      "value": 4.99,
+      "value": 4.98,
       "unit": "%",
-      "change": 0.09,
-      "date": "2026-12-17",
+      "change": -0.01,
+      "date": "2026-12-18",
       "history": [
-        {
-          "date": "2026-12-11",
-          "value": 4.88
-        },
         {
           "date": "2026-12-14",
           "value": 4.86
@@ -89,21 +85,21 @@
         {
           "date": "2026-12-17",
           "value": 4.99
+        },
+        {
+          "date": "2026-12-18",
+          "value": 4.98
         }
       ]
     },
     "DGS30": {
       "id": "DGS30",
       "label": "30Y Treasury Yield",
-      "value": 5.38,
+      "value": 5.37,
       "unit": "%",
-      "change": 0.08,
-      "date": "2026-12-17",
+      "change": -0.01,
+      "date": "2026-12-18",
       "history": [
-        {
-          "date": "2026-12-11",
-          "value": 5.26
-        },
         {
           "date": "2026-12-14",
           "value": 5.24
@@ -119,6 +115,10 @@
         {
           "date": "2026-12-17",
           "value": 5.38
+        },
+        {
+          "date": "2026-12-18",
+          "value": 5.37
         }
       ]
     },
