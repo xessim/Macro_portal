@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T19:43:19.557264Z",
+  "updated": "2026-12-23T14:39:54.640881Z",
   "source": "Federal Reserve Economic Data (FRED)",
   "indicators": {
     "FEDFUNDS": {
@@ -35,15 +35,11 @@
     "DGS2": {
       "id": "DGS2",
       "label": "2Y Treasury Yield",
-      "value": 4.81,
+      "value": 4.86,
       "unit": "%",
-      "change": 0.0,
-      "date": "2026-12-18",
+      "change": 0.05,
+      "date": "2026-12-21",
       "history": [
-        {
-          "date": "2026-12-14",
-          "value": 4.72
-        },
         {
           "date": "2026-12-15",
           "value": 4.67
@@ -59,21 +55,21 @@
         {
           "date": "2026-12-18",
           "value": 4.81
+        },
+        {
+          "date": "2026-12-21",
+          "value": 4.86
         }
       ]
     },
     "DGS10": {
       "id": "DGS10",
       "label": "10Y Treasury Yield",
-      "value": 4.98,
+      "value": 5.02,
       "unit": "%",
-      "change": -0.01,
-      "date": "2026-12-18",
+      "change": 0.04,
+      "date": "2026-12-21",
       "history": [
-        {
-          "date": "2026-12-14",
-          "value": 4.86
-        },
         {
           "date": "2026-12-15",
           "value": 4.84
@@ -89,21 +85,21 @@
         {
           "date": "2026-12-18",
           "value": 4.98
+        },
+        {
+          "date": "2026-12-21",
+          "value": 5.02
         }
       ]
     },
     "DGS30": {
       "id": "DGS30",
       "label": "30Y Treasury Yield",
-      "value": 5.37,
+      "value": 5.41,
       "unit": "%",
-      "change": -0.01,
-      "date": "2026-12-18",
+      "change": 0.04,
+      "date": "2026-12-21",
       "history": [
-        {
-          "date": "2026-12-14",
-          "value": 5.24
-        },
         {
           "date": "2026-12-15",
           "value": 5.24
@@ -119,21 +115,21 @@
         {
           "date": "2026-12-18",
           "value": 5.37
+        },
+        {
+          "date": "2026-12-21",
+          "value": 5.41
         }
       ]
     },
     "T10Y2Y": {
       "id": "T10Y2Y",
       "label": "2s10s Spread",
-      "value": 16.0,
+      "value": 17.0,
       "unit": "bps",
       "change": null,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "history": [
-        {
-          "date": "2026-12-15",
-          "value": 0.0
-        },
         {
           "date": "2026-12-16",
           "value": 0.0
@@ -149,21 +145,21 @@
         {
           "date": "2026-12-21",
           "value": 0.0
+        },
+        {
+          "date": "2026-12-22",
+          "value": 0.0
         }
       ]
     },
     "T10YIE": {
       "id": "T10YIE",
       "label": "10Y Breakeven Inflation",
-      "value": 2.15,
+      "value": 2.16,
       "unit": "%",
       "change": 0.01,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "history": [
-        {
-          "date": "2026-12-15",
-          "value": 2.07
-        },
         {
           "date": "2026-12-16",
           "value": 2.09
@@ -179,6 +175,10 @@
         {
           "date": "2026-12-21",
           "value": 2.15
+        },
+        {
+          "date": "2026-12-22",
+          "value": 2.16
         }
       ]
     },
@@ -215,18 +215,14 @@
     "PCEPILFE": {
       "id": "PCEPILFE",
       "label": "Core PCE YoY",
-      "value": 131.3,
+      "value": 131.7,
       "unit": "%",
-      "change": 0.4,
-      "date": "2026-10-01",
+      "change": 0.3,
+      "date": "2026-11-01",
       "history": [
         {
-          "date": "2026-06-01",
-          "value": 130.0
-        },
-        {
           "date": "2026-07-01",
-          "value": 130.1
+          "value": 130.2
         },
         {
           "date": "2026-08-01",
@@ -234,11 +230,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 130.9
+          "value": 131.0
         },
         {
           "date": "2026-10-01",
-          "value": 131.3
+          "value": 131.4
+        },
+        {
+          "date": "2026-11-01",
+          "value": 131.7
         }
       ]
     },
