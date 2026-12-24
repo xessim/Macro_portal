@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T19:23:07.917047Z",
+  "updated": "2026-12-24T14:39:51.695521Z",
   "source": "Federal Reserve Economic Data (FRED)",
   "indicators": {
     "FEDFUNDS": {
@@ -35,15 +35,11 @@
     "DGS2": {
       "id": "DGS2",
       "label": "2Y Treasury Yield",
-      "value": 4.86,
+      "value": 4.85,
       "unit": "%",
-      "change": 0.05,
-      "date": "2026-12-21",
+      "change": -0.01,
+      "date": "2026-12-22",
       "history": [
-        {
-          "date": "2026-12-15",
-          "value": 4.67
-        },
         {
           "date": "2026-12-16",
           "value": 4.71
@@ -59,6 +55,10 @@
         {
           "date": "2026-12-21",
           "value": 4.86
+        },
+        {
+          "date": "2026-12-22",
+          "value": 4.85
         }
       ]
     },
@@ -67,13 +67,9 @@
       "label": "10Y Treasury Yield",
       "value": 5.02,
       "unit": "%",
-      "change": 0.04,
-      "date": "2026-12-21",
+      "change": 0.0,
+      "date": "2026-12-22",
       "history": [
-        {
-          "date": "2026-12-15",
-          "value": 4.84
-        },
         {
           "date": "2026-12-16",
           "value": 4.9
@@ -89,6 +85,10 @@
         {
           "date": "2026-12-21",
           "value": 5.02
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.02
         }
       ]
     },
@@ -97,13 +97,9 @@
       "label": "30Y Treasury Yield",
       "value": 5.41,
       "unit": "%",
-      "change": 0.04,
-      "date": "2026-12-21",
+      "change": 0.0,
+      "date": "2026-12-22",
       "history": [
-        {
-          "date": "2026-12-15",
-          "value": 5.24
-        },
         {
           "date": "2026-12-16",
           "value": 5.3
@@ -119,6 +115,10 @@
         {
           "date": "2026-12-21",
           "value": 5.41
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.41
         }
       ]
     },
@@ -128,12 +128,8 @@
       "value": 17.0,
       "unit": "bps",
       "change": null,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "history": [
-        {
-          "date": "2026-12-16",
-          "value": 0.0
-        },
         {
           "date": "2026-12-17",
           "value": 0.0
@@ -149,21 +145,21 @@
         {
           "date": "2026-12-22",
           "value": 0.0
+        },
+        {
+          "date": "2026-12-23",
+          "value": 0.0
         }
       ]
     },
     "T10YIE": {
       "id": "T10YIE",
       "label": "10Y Breakeven Inflation",
-      "value": 2.16,
+      "value": 2.17,
       "unit": "%",
       "change": 0.01,
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "history": [
-        {
-          "date": "2026-12-16",
-          "value": 2.09
-        },
         {
           "date": "2026-12-17",
           "value": 2.13
@@ -179,6 +175,10 @@
         {
           "date": "2026-12-22",
           "value": 2.16
+        },
+        {
+          "date": "2026-12-23",
+          "value": 2.17
         }
       ]
     },
