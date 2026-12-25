@@ -1,27 +1,31 @@
 {
-  "updated": "2026-12-25T14:32:27.747843Z",
+  "updated": "2026-12-25T19:06:22.215437Z",
   "source": "CFTC Commitment of Traders \u2014 Legacy Futures Only",
   "note": "Non-commercial (speculative) net positions. Percentile of 3-year range.",
   "report_date": "2026-12-21",
   "instruments": [
     {
       "asset": "EUR/USD",
-      "cftc_name": "EURO FX - CHICAGO MERCANTILE EXCHANGE",
+      "cftc_name": "EURO FX/BRITISH POUND XRATE - CHICAGO MERCANTILE EXCHANGE",
       "category": "FX",
       "tags": [
         "EUR",
         "FX"
       ],
       "date": "2026-12-21",
-      "net": -4805,
-      "longs": 9644,
-      "shorts": 14449,
-      "oi": 41659,
-      "week_chg": 5548,
-      "pctile": 45,
+      "net": -83079,
+      "longs": 219442,
+      "shorts": 302521,
+      "oi": 849851,
+      "week_chg": -2785,
+      "pctile": 22,
       "direction": "short",
-      "crowd": "neutral",
-      "signal": null,
+      "crowd": "short",
+      "signal": {
+        "type": "LONG",
+        "strength": "mild",
+        "color": "green"
+      },
       "net_min": -157791,
       "net_max": 180305,
       "history": [
@@ -119,7 +123,7 @@
         },
         {
           "date": "2026-12-21",
-          "net": -83079
+          "net": -4805
         },
         {
           "date": "2026-12-21",
@@ -127,7 +131,7 @@
         },
         {
           "date": "2026-12-21",
-          "net": -4805
+          "net": -83079
         }
       ]
     },
@@ -264,19 +268,19 @@
     },
     {
       "asset": "USD/JPY",
-      "cftc_name": "JAPANESE YEN - CHICAGO MERCANTILE EXCHANGE",
+      "cftc_name": "EURO FX/JAPANESE YEN XRATE - CHICAGO MERCANTILE EXCHANGE",
       "category": "FX",
       "tags": [
         "JPY",
         "FX"
       ],
       "date": "2026-12-21",
-      "net": 1197,
-      "longs": 4971,
-      "shorts": 3774,
-      "oi": 18971,
-      "week_chg": 0,
-      "pctile": 48,
+      "net": 17512,
+      "longs": 162988,
+      "shorts": 145476,
+      "oi": 371632,
+      "week_chg": 12688,
+      "pctile": 53,
       "direction": "long",
       "crowd": "neutral",
       "signal": null,
@@ -381,11 +385,11 @@
         },
         {
           "date": "2026-12-21",
-          "net": 17512
+          "net": 1197
         },
         {
           "date": "2026-12-21",
-          "net": 1197
+          "net": 17512
         }
       ]
     },
@@ -1767,15 +1771,15 @@
         },
         {
           "date": "2026-12-08",
-          "net": -403
-        },
-        {
-          "date": "2026-12-08",
           "net": 160260
         },
         {
           "date": "2026-12-08",
           "net": -19825
+        },
+        {
+          "date": "2026-12-08",
+          "net": -403
         },
         {
           "date": "2026-12-14",
@@ -1791,15 +1795,15 @@
         },
         {
           "date": "2026-12-16",
-          "net": -382
-        },
-        {
-          "date": "2026-12-16",
           "net": 168557
         },
         {
           "date": "2026-12-16",
           "net": -22382
+        },
+        {
+          "date": "2026-12-16",
+          "net": -382
         },
         {
           "date": "2026-12-21",
@@ -2673,15 +2677,15 @@
         },
         {
           "date": "2026-12-08",
-          "net": -403
-        },
-        {
-          "date": "2026-12-08",
           "net": 160260
         },
         {
           "date": "2026-12-08",
           "net": -19825
+        },
+        {
+          "date": "2026-12-08",
+          "net": -403
         },
         {
           "date": "2026-12-14",
@@ -2697,15 +2701,15 @@
         },
         {
           "date": "2026-12-16",
-          "net": -382
-        },
-        {
-          "date": "2026-12-16",
           "net": 168557
         },
         {
           "date": "2026-12-16",
           "net": -22382
+        },
+        {
+          "date": "2026-12-16",
+          "net": -382
         },
         {
           "date": "2026-12-21",
@@ -2859,8 +2863,8 @@
     "total": 18,
     "extreme_long": 2,
     "crowded_long": 4,
-    "neutral": 3,
-    "crowded_short": 7,
+    "neutral": 2,
+    "crowded_short": 8,
     "extreme_short": 2
   }
 }
